@@ -33,13 +33,18 @@ jobs:
           EMAIL_USER: ${{ secrets.EMAIL_USER }}
           EMAIL_APP_PASSWORD: ${{ secrets.EMAIL_APP_PASSWORD }}
           EMAIL_TO: ${{ secrets.EMAIL_TO }}
-          PAGE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
-        run: python main.py
+        run: |
+          # Link a tu página para los avisos (funciona igual en corridas manuales y automáticas)
+          export PAGE_URL="https://${GITHUB_REPOSITORY_OWNER}.github.io/${GITHUB_REPOSITORY#*/}/"
+          python main.py
 
       - name: Guardar resultados
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data docs
-          git diff --cached --quiet || git commit -m "Actualizar ofertas $(date -u +'%Y-%m-%d %H:%M') UTC"
+          git diff --cached --quiet && exit 0
+          git commit -m "Actualizar ofertas $(date -u +'%Y-%m-%d %H:%M') UTC"
+          # Si editaste algo en el repo mientras corría, lo trae antes de subir
+          git pull --rebase
           git push
