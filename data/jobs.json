@@ -1,0 +1,74 @@
+[
+ {
+  "id": "remoteok:1138848",
+  "source": "remoteok",
+  "source_name": "Remote OK",
+  "source_home": "https://remoteok.com",
+  "title": "Business Operations & Admin Coordinator",
+  "company": "D2B",
+  "url": "https://remoteOK.com/remote-jobs/remote-business-operations-admin-coordinator-d2b-1138848",
+  "published": "2026-12-10T08:01:04Z",
+  "location": "",
+  "modality": "remote",
+  "scope": "international",
+  "job_type": "hr coordinator customer support marketing accounting payroll finance php admin exec content writing ops sales ecommerce shopify",
+  "full_time": null,
+  "score": 70,
+  "why": [
+   "admin",
+   "operations",
+   "erp",
+   "reconcil",
+   "concilia",
+   "invoic",
+   "workflow",
+   "xero"
+  ],
+  "first_seen": "2026-12-14T15:53:50Z"
+ },
+ {
+  "id": "jobicy:169042",
+  "source": "jobicy",
+  "source_name": "Jobicy",
+  "source_home": "https://jobicy.com",
+  "title": "Wallet Operations Specialist (LATAM Remote)",
+  "company": "Binance",
+  "url": "https://jobicy.com/jobs/169042-wallet-operations-specialist-latam-remote",
+  "published": "2026-12-14T12:03:44Z",
+  "location": "Argentina,  Brazil,  Mexico",
+  "modality": "remote",
+  "scope": "international",
+  "job_type": "Full-Time",
+  "full_time": true,
+  "score": 67,
+  "why": [
+   "operations",
+   "excel",
+   "automat",
+   "pide LATAM"
+  ],
+  "first_seen": "2026-12-14T15:53:50Z"
+ },
+ {
+  "id": "jobicy:168503",
+  "source": "jobicy",
+  "source_name": "Jobicy",
+  "source_home": "https://jobicy.com",
+  "title": "Legal Operations Specialist",
+  "company": "Supabase",
+  "url": "https://jobicy.com/jobs/168503-legal-operations-specialist",
+  "published": "2026-12-11T12:45:43Z",
+  "location": "Anywhere",
+  "modality": "remote",
+  "scope": "international",
+  "job_type": "Full-Time",
+  "full_time": true,
+  "score": 54,
+  "why": [
+   "operations",
+   "automat",
+   "workflow"
+  ],
+  "first_seen": "2026-12-14T15:53:50Z"
+ }
+]
