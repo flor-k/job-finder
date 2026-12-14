@@ -74,7 +74,8 @@ def main() -> None:
     for job in fetched:
         result = evaluate(job, cfg)
         if not result["keep"]:
-            rejected[result["reject"]] = rejected.get(result["reject"], 0) + 1
+            key = result["reject"].split(" (")[0]  # group "ubicación restringida (X)" across places
+            rejected[key] = rejected.get(key, 0) + 1
             if args.explain:
                 log.info("  descartada [%s] %s — %s", result["reject"], job["title"], job["location"])
             continue
@@ -99,7 +100,7 @@ def main() -> None:
     log.info("Encontradas: %d · aptas en página: %d · nuevas para avisar: %d",
              len(fetched), len(stored), len(new_jobs))
     if rejected:
-        top = sorted(rejected.items(), key=lambda kv: -kv[1])[:8]
+        top = sorted(rejected.items(), key=lambda kv: -kv[1])
         log.info("Motivos de descarte más comunes: %s", "; ".join(f"{k} ({v})" for k, v in top))
 
     page_url = os.getenv("PAGE_URL")
