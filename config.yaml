@@ -1,0 +1,197 @@
+# Configuración del buscador de trabajo.
+# Podés editar este archivo directamente desde GitHub (ícono del lápiz).
+
+# Puntaje mínimo (0-100) para que una oferta aparezca en la página y se notifique.
+min_score: 40
+
+# Solo se notifican ofertas publicadas hace menos de estas horas.
+# El buscador corre cada hora; 3 h da margen por si una corrida falla o la fuente tarda.
+max_age_hours: 3
+
+# Cuántos días se guardan las ofertas en la página.
+keep_days: 30
+
+# ¿Mostrar ofertas cuyo tipo de jornada no se informa? (true = sí, marcadas como "jornada sin informar")
+allow_unknown_job_type: true
+
+# --- Qué puestos te interesan -------------------------------------------------
+# Palabras en el TÍTULO que suman puntos (en minúscula; se buscan como fragmentos).
+title_keywords:
+  # inglés
+  "administrative": 45
+  "admin ": 40
+  "administrator": 25
+  "office manager": 40
+  "operations": 40
+  "business operations": 45
+  "process improvement": 45
+  "process automation": 50
+  "automation specialist": 40
+  "finance & admin": 50
+  "finance and admin": 50
+  "finance operations": 45
+  "accounts receivable": 40
+  "accounts payable": 35
+  "billing": 35
+  "bookkeep": 30
+  "back office": 35
+  "revops": 25
+  "revenue operations": 30
+  # castellano
+  "administrativ": 45
+  "administración": 45
+  "administracion": 45
+  "operaciones": 40
+  "procesos": 40
+  "mejora continua": 45
+  "automatizaci": 45
+  "facturaci": 35
+  "cobranza": 30
+  "tesorer": 30
+
+# Palabras en la DESCRIPCIÓN que suman (tus habilidades). Cada una suma una vez.
+skill_keywords:
+  "excel": 6
+  "google sheets": 4
+  "sql": 6
+  "python": 6
+  "power bi": 5
+  "erp": 5
+  "reconcil": 5
+  "concilia": 5
+  "invoic": 4
+  "factura": 4
+  "automat": 6
+  "zapier": 4
+  "make.com": 3
+  "n8n": 4
+  "process improvement": 5
+  "mejora de procesos": 5
+  "workflow": 3
+  "spreadsheet": 3
+  "chargeback": 4
+  "collections": 3
+  "netsuite": 3
+  "quickbooks": 3
+  "xero": 3
+
+# Si el TÍTULO contiene alguna de estas, la oferta se descarta.
+exclude_title:
+  - "senior"
+  - "sr."
+  - "sr "
+  - "lead"
+  - "head of"
+  - "director"
+  - "vp "
+  - "vice president"
+  - "principal"
+  - "chief"
+  - "engineer"
+  - "developer"
+  - "devops"
+  - "sales"
+  - "account executive"
+  - "business development"
+  - "nurse"
+  - "medical"
+  - "intern"
+  - "pasant"
+  - "attorney"
+  - "counsel"
+  - "lawyer"
+  - "cpa"
+
+# Si la DESCRIPCIÓN contiene alguna de estas, se descarta (requisitos que no cumplís).
+exclude_description:
+  - "5+ years"
+  - "6+ years"
+  - "7+ years"
+  - "8+ years"
+  - "10+ years"
+  - "cpa required"
+  - "must be a cpa"
+  - "us citizen"
+  - "u.s. citizen"
+  - "must reside in the us"
+  - "must be located in the us"
+  - "must be based in the us"
+  - "authorized to work in the united states"
+  - "security clearance"
+  - "contador público"
+  - "contador publico"
+
+# --- Dónde -------------------------------------------------------------------
+# Solo trabajos 100% remotos de alcance internacional, abiertos a personas en LATAM.
+# Se descartan: híbridos, presenciales y remotos restringidos a un solo país (incluida Argentina).
+
+# Si la ubicación menciona alguna de estas, la oferta acepta LATAM (y suma puntos).
+latam_locations:
+  - "latam"
+  - "latin america"
+  - "latinoamérica"
+  - "latinoamerica"
+  - "south america"
+  - "americas"
+  - "argentina"
+
+# Si la ubicación dice alguna de estas, está abierta a cualquier país.
+worldwide_locations:
+  - "anywhere"
+  - "worldwide"
+  - "world"
+  - "global"
+
+# true = solo ofertas que mencionan LATAM explícitamente (descarta las "worldwide").
+# false = también muestra las abiertas a todo el mundo, porque podés aplicar igual.
+require_explicit_latam: false
+
+# Se descarta si la ubicación menciona alguna de estas y ninguna de las listas de arriba.
+remote_blocked_locations:
+  - "us only"
+  - "usa only"
+  - "united states"
+  - "usa"
+  - "canada"
+  - "north america"
+  - "europe"
+  - "emea"
+  - "uk"
+  - "united kingdom"
+  - "germany"
+  - "india"
+  - "philippines"
+  - "apac"
+  - "asia"
+  - "australia"
+  - "mexico"
+  - "brazil"
+  - "colombia"
+
+# --- Fuentes -----------------------------------------------------------------
+sources:
+  getonboard:
+    enabled: true
+    queries:
+      - "administrativo"
+      - "administración"
+      - "operaciones"
+      - "operations"
+      - "procesos"
+      - "automatización"
+      - "facturación"
+      - "back office"
+      - "administrative"
+      - "process automation"
+  remoteok:
+    enabled: true
+  weworkremotely:
+    enabled: true
+  himalayas:
+    enabled: true
+    pages: 3          # 100 ofertas por página, las más nuevas primero
+  jobicy:
+    enabled: true
+    geos: ["latam", "argentina", "anywhere"]
+  remotive:
+    enabled: true
