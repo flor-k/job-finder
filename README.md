@@ -90,6 +90,9 @@ python main.py --dry-run --explain                       # corrida real sin mand
 - **Get on Board** solo aporta sus ofertas 100% remotas abiertas a varios países o sin restricción. Su tipo de jornada se lee del campo
   `modality`; si en la primera corrida ves muchas marcadas mal, revisá `GETONBOARD_MODALITY` en `jobfinder/sources.py`.
 - **Remotive** se consulta cada 6 horas como máximo, porque piden no consultarlos seguido.
+- Cada fuente se consulta con búsquedas de tus roles (en `config.yaml` → `sources`): Himalayas filtra por Argentina y
+  full-time, Jobicy por LATAM/worldwide y palabra clave, We Work Remotely por categorías afines.
+  Para sumar o sacar búsquedas, editá esas listas.
 - Remote OK y Jobicy piden mencionarlos como fuente y enlazar al aviso original: la página ya lo hace ("vía …").
 - GitHub puede demorar unos minutos las tareas programadas. Si pausa el workflow por inactividad, te avisa por mail y se reactiva con un clic en Actions.
 - El estado "aplicada/descartada" se guarda en el navegador donde lo marcás.
