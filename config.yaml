@@ -2,7 +2,7 @@
 # Podés editar este archivo directamente desde GitHub (ícono del lápiz).
 
 # Puntaje mínimo (0-100) para que una oferta aparezca en la página y se notifique.
-min_score: 40
+min_score: 35
 
 # Solo se notifican ofertas publicadas hace menos de estas horas.
 # El buscador corre cada hora; 3 h da margen por si una corrida falla o la fuente tarda.
@@ -21,7 +21,18 @@ title_keywords:
   "administrative": 45
   "admin ": 40
   "administrator": 25
+  "office administrator": 45
   "office manager": 40
+  "executive assistant": 45
+  "virtual assistant": 40
+  "personal assistant": 35
+  "administrative coordinator": 45
+  "operations coordinator": 45
+  "operations associate": 45
+  "operations assistant": 45
+  "assistant": 25
+  "coordinator": 20
+  "data entry": 30
   "operations": 40
   "business operations": 45
   "process improvement": 45
@@ -35,6 +46,7 @@ title_keywords:
   "billing": 35
   "bookkeep": 30
   "back office": 35
+  "backoffice": 35
   "revops": 25
   "revenue operations": 30
   # castellano
@@ -48,6 +60,11 @@ title_keywords:
   "facturaci": 35
   "cobranza": 30
   "tesorer": 30
+  "asistente": 30
+  "asistente ejecutiv": 45
+  "asistente virtual": 40
+  "coordinador": 20
+  "coordinadora": 20
 
 # Palabras en la DESCRIPCIÓN que suman (tus habilidades). Cada una suma una vez.
 skill_keywords:
@@ -75,28 +92,36 @@ skill_keywords:
   "quickbooks": 3
   "xero": 3
 
-# Si el TÍTULO contiene alguna de estas, la oferta se descarta.
+# Si el TÍTULO contiene alguna de estas PALABRAS (palabra completa), la oferta se descarta.
 exclude_title:
   - "senior"
-  - "sr."
-  - "sr "
+  - "sr"
   - "lead"
+  - "leader"
   - "head of"
   - "director"
-  - "vp "
+  - "vp"
   - "vice president"
   - "principal"
   - "chief"
   - "engineer"
+  - "engineering"
   - "developer"
   - "devops"
+  - "system administrator"
+  - "systems administrator"
+  - "sysadmin"
+  - "database administrator"
+  - "salesforce administrator"
   - "sales"
   - "account executive"
   - "business development"
   - "nurse"
   - "medical"
   - "intern"
-  - "pasant"
+  - "internship"
+  - "pasante"
+  - "pasantía"
   - "attorney"
   - "counsel"
   - "lawyer"
@@ -187,11 +212,30 @@ sources:
     enabled: true
   weworkremotely:
     enabled: true
+    feeds:            # feed general + categorías afines a tu perfil
+      - "remote-jobs"
+      - "categories/remote-management-and-finance-jobs"
+      - "categories/remote-customer-support-jobs"
+      - "categories/all-other-remote-jobs"
   himalayas:
     enabled: true
-    pages: 3          # 100 ofertas por página, las más nuevas primero
+    # Búsqueda filtrada por Himalayas: full-time, junior/semi-senior, que acepten Argentina.
+    queries:
+      - "administrative"
+      - "operations"
+      - "executive assistant"
+      - "virtual assistant"
+      - "office manager"
+      - "process improvement"
+      - "automation"
+      - "back office"
+      - "billing"
+      - "bookkeeper"
+    pages_per_query: 2
   jobicy:
     enabled: true
-    geos: ["latam", "argentina", "anywhere"]
+    geos: ["latam", "anywhere"]
+    tags: ["administrative", "operations", "assistant", "back office", "process"]
   remotive:
     enabled: true
+    searches: ["administrative", "operations", "assistant"]
