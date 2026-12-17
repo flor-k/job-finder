@@ -2689,5 +2689,27 @@
    "pide LATAM"
   ],
   "first_seen": "2026-12-16T17:56:46Z"
+ },
+ {
+  "id": "himalayas:https://himalayas.app/companies/ataraxis-management/jobs/healthcare-virtual-assistant-mental-health-practice-remote-2818611799",
+  "source": "himalayas",
+  "source_name": "Himalayas",
+  "source_home": "https://himalayas.app",
+  "title": "Healthcare Virtual Assistant (Mental Health Practice | Remote)",
+  "company": "Ataraxis Management",
+  "url": "https://himalayas.app/companies/ataraxis-management/jobs/healthcare-virtual-assistant-mental-health-practice-remote-2818611799?utm_source=api",
+  "published": "2026-11-30T19:30:17Z",
+  "location": "Argentina, Belize, Bolivia, Brazil, Chile, Colombia, Costa Rica, Ecuador, El Salvador, Falkland Islands (Malvinas), French Guiana, Guatemala, Guyana, Honduras, Nicaragua, Panama, Paraguay, Peru, Philippines, Suriname, Uruguay, Venezuela",
+  "modality": "remote",
+  "scope": "international",
+  "job_type": "Full Time",
+  "full_time": true,
+  "score": 61,
+  "why": [
+   "virtual assistant",
+   "excel",
+   "pide LATAM"
+  ],
+  "first_seen": "2026-12-17T05:47:44Z"
  }
 ]
