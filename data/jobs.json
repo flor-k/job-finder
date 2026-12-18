@@ -855,30 +855,6 @@
   "first_seen": "2026-12-14T16:14:01Z"
  },
  {
-  "id": "himalayas:https://himalayas.app/companies/marcohire/jobs/operations-coordinator-4141693443",
-  "source": "himalayas",
-  "source_name": "Himalayas",
-  "source_home": "https://himalayas.app",
-  "title": "Operations Coordinator",
-  "company": "Marco",
-  "url": "https://himalayas.app/companies/marcohire/jobs/operations-coordinator-4141693443?utm_source=api",
-  "published": "2026-11-18T01:42:03Z",
-  "location": "Argentina, Brazil, Chile, Colombia, Costa Rica, Guatemala",
-  "modality": "remote",
-  "scope": "international",
-  "job_type": "Full Time",
-  "full_time": true,
-  "score": 74,
-  "why": [
-   "operations coordinator",
-   "automat",
-   "process improvement",
-   "workflow",
-   "pide LATAM"
-  ],
-  "first_seen": "2026-12-14T16:14:01Z"
- },
- {
   "id": "himalayas:https://himalayas.app/companies/lovirtual-llc/jobs/asistente-virtual-administrativo",
   "source": "himalayas",
   "source_name": "Himalayas",
