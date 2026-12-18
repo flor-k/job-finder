@@ -2730,5 +2730,48 @@
    "pide LATAM"
   ],
   "first_seen": "2026-12-14T16:14:01Z"
+ },
+ {
+  "id": "himalayas:https://himalayas.app/companies/work-better-now/jobs/executive-assistant",
+  "source": "himalayas",
+  "source_name": "Himalayas",
+  "source_home": "https://himalayas.app",
+  "title": "Executive Assistant",
+  "company": "Work Better Now",
+  "url": "https://himalayas.app/companies/work-better-now/jobs/executive-assistant?utm_source=api",
+  "published": "2026-12-05T08:08:32Z",
+  "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), French Guiana, Grenada, Guadeloupe, Guatemala, Guyana, Haiti, Honduras, Jamaica, Martinique, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Barthélemy, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Vincent and the Grenadines, Sint Maarten (Dutch part), Suriname, Trinidad and Tobago, Turks and Caicos Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
+  "modality": "remote",
+  "scope": "international",
+  "job_type": "Full Time",
+  "full_time": true,
+  "score": 66,
+  "why": [
+   "executive assistant",
+   "excel",
+   "pide LATAM"
+  ],
+  "first_seen": "2026-12-18T15:44:40Z"
+ },
+ {
+  "id": "jobicy:169713",
+  "source": "jobicy",
+  "source_name": "Jobicy",
+  "source_home": "https://jobicy.com",
+  "title": "Assistant Relationship Manager, LatAm",
+  "company": "OKX",
+  "url": "https://jobicy.com/jobs/169713-assistant-relationship-manager-latam",
+  "published": "2026-12-18T08:01:02Z",
+  "location": "LATAM",
+  "modality": "remote",
+  "scope": "international",
+  "job_type": "Full-Time",
+  "full_time": true,
+  "score": 40,
+  "why": [
+   "assistant",
+   "pide LATAM"
+  ],
+  "first_seen": "2026-12-18T15:44:40Z"
  }
 ]
