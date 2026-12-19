@@ -2773,5 +2773,99 @@
    "pide LATAM"
   ],
   "first_seen": "2026-12-18T15:44:40Z"
+ },
+ {
+  "id": "himalayas:https://himalayas.app/companies/valatam/jobs/administrative-associate-latam-2726060105",
+  "source": "himalayas",
+  "source_name": "Himalayas",
+  "source_home": "https://himalayas.app",
+  "title": "Administrative Associate - LATAM",
+  "company": "Valatam",
+  "url": "https://himalayas.app/companies/valatam/jobs/administrative-associate-latam-2726060105?utm_source=api",
+  "published": "2026-11-28T00:21:37Z",
+  "location": "Argentina, Colombia, Ecuador, Guatemala, Nicaragua, Venezuela",
+  "modality": "remote",
+  "scope": "international",
+  "job_type": "Full Time",
+  "full_time": true,
+  "score": 69,
+  "why": [
+   "administrative",
+   "excel",
+   "workflow",
+   "pide LATAM"
+  ],
+  "first_seen": "2026-12-19T06:09:55Z"
+ },
+ {
+  "id": "himalayas:https://himalayas.app/companies/hirescout-inc/jobs/philippines-virtual-assistant-for-active-pooling",
+  "source": "himalayas",
+  "source_name": "Himalayas",
+  "source_home": "https://himalayas.app",
+  "title": "(Philippines) - Virtual Assistant: For Active Pooling",
+  "company": "HireScout, Inc.",
+  "url": "https://himalayas.app/companies/hirescout-inc/jobs/philippines-virtual-assistant-for-active-pooling?utm_source=api",
+  "published": "2026-11-21T18:09:27Z",
+  "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Philippines, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
+  "modality": "remote",
+  "scope": "international",
+  "job_type": "Full Time",
+  "full_time": true,
+  "score": 61,
+  "why": [
+   "virtual assistant",
+   "excel",
+   "pide LATAM"
+  ],
+  "first_seen": "2026-12-19T06:09:55Z"
+ },
+ {
+  "id": "himalayas:https://himalayas.app/companies/we-clone-you/jobs/virtual-assistant-performance-marketing-specialist",
+  "source": "himalayas",
+  "source_name": "Himalayas",
+  "source_home": "https://himalayas.app",
+  "title": "Virtual Assistant - Performance Marketing Specialist",
+  "company": "We Clone You",
+  "url": "https://himalayas.app/companies/we-clone-you/jobs/virtual-assistant-performance-marketing-specialist?utm_source=api",
+  "published": "2026-11-19T18:15:14Z",
+  "location": "Argentina",
+  "modality": "remote",
+  "scope": "international",
+  "job_type": "Full Time",
+  "full_time": true,
+  "score": 70,
+  "why": [
+   "virtual assistant",
+   "excel",
+   "google sheets",
+   "erp",
+   "pide LATAM"
+  ],
+  "first_seen": "2026-12-19T06:09:55Z"
+ },
+ {
+  "id": "jobicy:163186",
+  "source": "jobicy",
+  "source_name": "Jobicy",
+  "source_home": "https://jobicy.com",
+  "title": "Operations Specialist",
+  "company": "Fresh Prints",
+  "url": "https://jobicy.com/jobs/163186-operations-specialist",
+  "published": "2026-12-19T02:50:41Z",
+  "location": "LATAM",
+  "modality": "remote",
+  "scope": "international",
+  "job_type": "Full-Time",
+  "full_time": true,
+  "score": 78,
+  "why": [
+   "operations",
+   "excel",
+   "python",
+   "erp",
+   "automat",
+   "pide LATAM"
+  ],
+  "first_seen": "2026-12-19T06:09:55Z"
  }
 ]
