@@ -185,28 +185,6 @@
   "first_seen": "2026-12-14T16:14:01Z"
  },
  {
-  "id": "wwr:https://weworkremotely.com/remote-jobs/elation-health-billing-subject-matter-expert-support",
-  "source": "weworkremotely",
-  "source_name": "We Work Remotely",
-  "source_home": "https://weworkremotely.com",
-  "title": "Billing Subject Matter Expert- Support",
-  "company": "Elation Health",
-  "url": "https://weworkremotely.com/remote-jobs/elation-health-billing-subject-matter-expert-support?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-  "published": "2026-11-19T18:31:00Z",
-  "location": "Anywhere in the World",
-  "modality": "remote",
-  "scope": "international",
-  "job_type": "Full-Time",
-  "full_time": true,
-  "score": 46,
-  "why": [
-   "billing",
-   "workflow",
-   "collections"
-  ],
-  "first_seen": "2026-12-14T16:14:01Z"
- },
- {
   "id": "wwr:https://weworkremotely.com/remote-jobs/ynab-relentlessly-curious-legal-operations-contracts-manager",
   "source": "weworkremotely",
   "source_name": "We Work Remotely",
@@ -635,125 +613,6 @@
    "excel",
    "google sheets",
    "spreadsheet",
-   "pide LATAM"
-  ],
-  "first_seen": "2026-12-14T16:14:01Z"
- },
- {
-  "id": "himalayas:https://himalayas.app/companies/cobalto-talent/jobs/06_bilingual-executive-assistant-ai-powered",
-  "source": "himalayas",
-  "source_name": "Himalayas",
-  "source_home": "https://himalayas.app",
-  "title": "06_Bilingual Executive Assistant (AI-Powered)",
-  "company": "Cobalto Talent",
-  "url": "https://himalayas.app/companies/cobalto-talent/jobs/06_bilingual-executive-assistant-ai-powered?utm_source=api",
-  "published": "2026-11-19T17:00:39Z",
-  "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), French Guiana, Greenland, Grenada, Guadeloupe, Guatemala, Guyana, Haiti, Honduras, Jamaica, Martinique, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Barthélemy, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, Sint Maarten (Dutch part), Suriname, Trinidad and Tobago, Turks and Caicos Islands, United States, United States Minor Outlying Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
-  "modality": "remote",
-  "scope": "international",
-  "job_type": "Full Time",
-  "full_time": true,
-  "score": 75,
-  "why": [
-   "executive assistant",
-   "excel",
-   "automat",
-   "workflow",
-   "pide LATAM"
-  ],
-  "first_seen": "2026-12-14T16:14:01Z"
- },
- {
-  "id": "himalayas:https://himalayas.app/companies/freedup/jobs/remote-executive-assistant-business-personal-support",
-  "source": "himalayas",
-  "source_name": "Himalayas",
-  "source_home": "https://himalayas.app",
-  "title": "Remote Executive Assistant - Business & Personal Support",
-  "company": "FreedUp",
-  "url": "https://himalayas.app/companies/freedup/jobs/remote-executive-assistant-business-personal-support?utm_source=api",
-  "published": "2026-11-19T17:00:02Z",
-  "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
-  "modality": "remote",
-  "scope": "international",
-  "job_type": "Full Time",
-  "full_time": true,
-  "score": 70,
-  "why": [
-   "executive assistant",
-   "excel",
-   "invoic",
-   "pide LATAM"
-  ],
-  "first_seen": "2026-12-14T16:14:01Z"
- },
- {
-  "id": "himalayas:https://himalayas.app/companies/neowork/jobs/operations-associate-8896569455",
-  "source": "himalayas",
-  "source_name": "Himalayas",
-  "source_home": "https://himalayas.app",
-  "title": "Operations Associate",
-  "company": "NeoWork",
-  "url": "https://himalayas.app/companies/neowork/jobs/operations-associate-8896569455?utm_source=api",
-  "published": "2026-11-19T17:06:54Z",
-  "location": "Argentina",
-  "modality": "remote",
-  "scope": "international",
-  "job_type": "Full Time",
-  "full_time": true,
-  "score": 86,
-  "why": [
-   "operations associate",
-   "excel",
-   "google sheets",
-   "automat",
-   "zapier",
-   "workflow",
-   "spreadsheet",
-   "pide LATAM"
-  ],
-  "first_seen": "2026-12-14T16:14:01Z"
- },
- {
-  "id": "himalayas:https://himalayas.app/companies/neowork/jobs/executive-assistant",
-  "source": "himalayas",
-  "source_name": "Himalayas",
-  "source_home": "https://himalayas.app",
-  "title": "Executive Assistant",
-  "company": "NeoWork",
-  "url": "https://himalayas.app/companies/neowork/jobs/executive-assistant?utm_source=api",
-  "published": "2026-11-19T17:06:54Z",
-  "location": "Argentina",
-  "modality": "remote",
-  "scope": "international",
-  "job_type": "Full Time",
-  "full_time": true,
-  "score": 66,
-  "why": [
-   "executive assistant",
-   "excel",
-   "pide LATAM"
-  ],
-  "first_seen": "2026-12-14T16:14:01Z"
- },
- {
-  "id": "himalayas:https://himalayas.app/companies/lovirtual-llc/jobs/asistente-virtual-administrativo",
-  "source": "himalayas",
-  "source_name": "Himalayas",
-  "source_home": "https://himalayas.app",
-  "title": "Asistente Virtual Administrativo",
-  "company": "LoVirtual LLC",
-  "url": "https://himalayas.app/companies/lovirtual-llc/jobs/asistente-virtual-administrativo?utm_source=api",
-  "published": "2026-11-19T17:02:57Z",
-  "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
-  "modality": "remote",
-  "scope": "international",
-  "job_type": "Full Time",
-  "full_time": true,
-  "score": 64,
-  "why": [
-   "administrativ",
-   "asistente",
-   "factura",
    "pide LATAM"
   ],
   "first_seen": "2026-12-14T16:14:01Z"
@@ -1397,77 +1256,6 @@
   "first_seen": "2026-12-14T16:14:01Z"
  },
  {
-  "id": "himalayas:https://himalayas.app/companies/hyre/jobs/executive-assistant",
-  "source": "himalayas",
-  "source_name": "Himalayas",
-  "source_home": "https://himalayas.app",
-  "title": "Executive Assistant",
-  "company": "Hyre",
-  "url": "https://himalayas.app/companies/hyre/jobs/executive-assistant?utm_source=api",
-  "published": "2026-11-19T17:02:23Z",
-  "location": "Argentina, Brazil, Cameroon, Colombia, India, Kenya, Mexico, Pakistan, Peru, Philippines, South Africa, Venezuela",
-  "modality": "remote",
-  "scope": "international",
-  "job_type": "Full Time",
-  "full_time": true,
-  "score": 69,
-  "why": [
-   "executive assistant",
-   "excel",
-   "workflow",
-   "pide LATAM"
-  ],
-  "first_seen": "2026-12-14T16:14:01Z"
- },
- {
-  "id": "himalayas:https://himalayas.app/companies/pavago/jobs/executive-marketing-coordinator-operations-support-6188679840",
-  "source": "himalayas",
-  "source_name": "Himalayas",
-  "source_home": "https://himalayas.app",
-  "title": "Executive Marketing Coordinator - Operations Support",
-  "company": "Pavago",
-  "url": "https://himalayas.app/companies/pavago/jobs/executive-marketing-coordinator-operations-support-6188679840?utm_source=api",
-  "published": "2026-11-19T18:18:34Z",
-  "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), French Guiana, Grenada, Guadeloupe, Guatemala, Guyana, Haiti, Honduras, Jamaica, Martinique, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Barthélemy, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Vincent and the Grenadines, Sint Maarten (Dutch part), Suriname, Trinidad and Tobago, Turks and Caicos Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
-  "modality": "remote",
-  "scope": "international",
-  "job_type": "Full Time",
-  "full_time": true,
-  "score": 74,
-  "why": [
-   "coordinator",
-   "operations",
-   "excel",
-   "google sheets",
-   "automat",
-   "workflow",
-   "pide LATAM"
-  ],
-  "first_seen": "2026-12-14T16:14:01Z"
- },
- {
-  "id": "himalayas:https://himalayas.app/companies/talent-sam/jobs/executive-assistant",
-  "source": "himalayas",
-  "source_name": "Himalayas",
-  "source_home": "https://himalayas.app",
-  "title": "Executive Assistant",
-  "company": "Talent Sam",
-  "url": "https://himalayas.app/companies/talent-sam/jobs/executive-assistant?utm_source=api",
-  "published": "2026-11-19T18:17:23Z",
-  "location": "Argentina, Brazil, Mexico",
-  "modality": "remote",
-  "scope": "international",
-  "job_type": "Full Time",
-  "full_time": true,
-  "score": 66,
-  "why": [
-   "executive assistant",
-   "excel",
-   "pide LATAM"
-  ],
-  "first_seen": "2026-12-14T16:14:01Z"
- },
- {
   "id": "himalayas:https://himalayas.app/companies/toplent/jobs/finance-assistant",
   "source": "himalayas",
   "source_name": "Himalayas",
@@ -1490,29 +1278,6 @@
    "invoic",
    "quickbooks",
    "xero",
-   "pide LATAM"
-  ],
-  "first_seen": "2026-12-14T16:14:01Z"
- },
- {
-  "id": "himalayas:https://himalayas.app/companies/ourassistants/jobs/latam-maintenance-coordinator",
-  "source": "himalayas",
-  "source_name": "Himalayas",
-  "source_home": "https://himalayas.app",
-  "title": "LATAM Maintenance Coordinator",
-  "company": "OurAssistants",
-  "url": "https://himalayas.app/companies/ourassistants/jobs/latam-maintenance-coordinator?utm_source=api",
-  "published": "2026-11-19T18:09:24Z",
-  "location": "Argentina, Colombia, Honduras, Mexico, Nicaragua",
-  "modality": "remote",
-  "scope": "international",
-  "job_type": "Full Time",
-  "full_time": true,
-  "score": 45,
-  "why": [
-   "coordinator",
-   "excel",
-   "invoic",
    "pide LATAM"
   ],
   "first_seen": "2026-12-14T16:14:01Z"
@@ -1559,30 +1324,6 @@
   "why": [
    "asistente",
    "factura",
-   "pide LATAM"
-  ],
-  "first_seen": "2026-12-14T16:14:01Z"
- },
- {
-  "id": "himalayas:https://himalayas.app/companies/neowork/jobs/operations-manager-463064693",
-  "source": "himalayas",
-  "source_name": "Himalayas",
-  "source_home": "https://himalayas.app",
-  "title": "Operations Manager",
-  "company": "NeoWork",
-  "url": "https://himalayas.app/companies/neowork/jobs/operations-manager-463064693?utm_source=api",
-  "published": "2026-11-19T17:06:54Z",
-  "location": "Argentina",
-  "modality": "remote",
-  "scope": "international",
-  "job_type": "Full Time",
-  "full_time": true,
-  "score": 70,
-  "why": [
-   "operations",
-   "excel",
-   "google sheets",
-   "process improvement",
    "pide LATAM"
   ],
   "first_seen": "2026-12-14T16:14:01Z"
@@ -1654,30 +1395,6 @@
   "score": 63,
   "why": [
    "operations",
-   "process improvement",
-   "workflow",
-   "pide LATAM"
-  ],
-  "first_seen": "2026-12-14T16:14:01Z"
- },
- {
-  "id": "himalayas:https://himalayas.app/companies/neowork/jobs/revops-salesforce-specialist-8023097456",
-  "source": "himalayas",
-  "source_name": "Himalayas",
-  "source_home": "https://himalayas.app",
-  "title": "RevOps & Salesforce Specialist",
-  "company": "NeoWork",
-  "url": "https://himalayas.app/companies/neowork/jobs/revops-salesforce-specialist-8023097456?utm_source=api",
-  "published": "2026-11-19T17:06:54Z",
-  "location": "Argentina",
-  "modality": "remote",
-  "scope": "international",
-  "job_type": "Full Time",
-  "full_time": true,
-  "score": 54,
-  "why": [
-   "revops",
-   "automat",
    "process improvement",
    "workflow",
    "pide LATAM"
@@ -1763,29 +1480,6 @@
   "first_seen": "2026-12-14T16:14:01Z"
  },
  {
-  "id": "himalayas:https://himalayas.app/companies/acclaro/jobs/localization-project-coordinator-5032910527",
-  "source": "himalayas",
-  "source_name": "Himalayas",
-  "source_home": "https://himalayas.app",
-  "title": "Localization Project Coordinator",
-  "company": "Acclaro",
-  "url": "https://himalayas.app/companies/acclaro/jobs/localization-project-coordinator-5032910527?utm_source=api",
-  "published": "2026-11-19T17:07:11Z",
-  "location": "Argentina",
-  "modality": "remote",
-  "scope": "international",
-  "job_type": "Full Time",
-  "full_time": true,
-  "score": 46,
-  "why": [
-   "coordinator",
-   "excel",
-   "process improvement",
-   "pide LATAM"
-  ],
-  "first_seen": "2026-12-14T16:14:01Z"
- },
- {
   "id": "himalayas:https://himalayas.app/companies/work-better-now/jobs/bookkeeper",
   "source": "himalayas",
   "source_name": "Himalayas",
@@ -1861,32 +1555,6 @@
   "first_seen": "2026-12-14T16:14:01Z"
  },
  {
-  "id": "himalayas:https://himalayas.app/companies/pavago/jobs/operations-assistant-executive-support-special-projects-2057184533",
-  "source": "himalayas",
-  "source_name": "Himalayas",
-  "source_home": "https://himalayas.app",
-  "title": "Operations Assistant | Executive Support & Special Projects",
-  "company": "Pavago",
-  "url": "https://himalayas.app/companies/pavago/jobs/operations-assistant-executive-support-special-projects-2057184533?utm_source=api",
-  "published": "2026-11-19T18:08:15Z",
-  "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), French Guiana, Greenland, Grenada, Guadeloupe, Guatemala, Guyana, Haiti, Honduras, Jamaica, Martinique, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Barthélemy, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, Sint Maarten (Dutch part), South Africa, Suriname, Trinidad and Tobago, Turks and Caicos Islands, United States, United States Minor Outlying Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
-  "modality": "remote",
-  "scope": "international",
-  "job_type": "Full Time",
-  "full_time": true,
-  "score": 83,
-  "why": [
-   "operations assistant",
-   "excel",
-   "automat",
-   "process improvement",
-   "workflow",
-   "spreadsheet",
-   "pide LATAM"
-  ],
-  "first_seen": "2026-12-14T16:14:01Z"
- },
- {
   "id": "himalayas:https://himalayas.app/companies/adaptive-teams/jobs/amazon-operations-manager-fully-remote-8770080418",
   "source": "himalayas",
   "source_name": "Himalayas",
@@ -1936,32 +1604,6 @@
   "first_seen": "2026-12-14T16:14:01Z"
  },
  {
-  "id": "himalayas:https://himalayas.app/companies/avicado/jobs/business-operations-coordinator",
-  "source": "himalayas",
-  "source_name": "Himalayas",
-  "source_home": "https://himalayas.app",
-  "title": "Business Operations Coordinator",
-  "company": "Avicado",
-  "url": "https://himalayas.app/companies/avicado/jobs/business-operations-coordinator?utm_source=api",
-  "published": "2026-11-19T17:09:03Z",
-  "location": "Argentina",
-  "modality": "remote",
-  "scope": "international",
-  "job_type": "Full Time",
-  "full_time": true,
-  "score": 78,
-  "why": [
-   "operations coordinator",
-   "business operations",
-   "excel",
-   "erp",
-   "invoic",
-   "spreadsheet",
-   "pide LATAM"
-  ],
-  "first_seen": "2026-12-14T16:14:01Z"
- },
- {
   "id": "himalayas:https://himalayas.app/companies/motum/jobs/payroll-billing-coordinator",
   "source": "himalayas",
   "source_name": "Himalayas",
@@ -1984,56 +1626,6 @@
    "invoic",
    "workflow",
    "quickbooks",
-   "pide LATAM"
-  ],
-  "first_seen": "2026-12-14T16:14:01Z"
- },
- {
-  "id": "himalayas:https://himalayas.app/companies/lumimeds/jobs/payment-operations-specialist-us",
-  "source": "himalayas",
-  "source_name": "Himalayas",
-  "source_home": "https://himalayas.app",
-  "title": "Payment Operations Specialist - US",
-  "company": "LumiMeds",
-  "url": "https://himalayas.app/companies/lumimeds/jobs/payment-operations-specialist-us?utm_source=api",
-  "published": "2026-11-19T17:01:45Z",
-  "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
-  "modality": "remote",
-  "scope": "international",
-  "job_type": "Full Time",
-  "full_time": true,
-  "score": 73,
-  "why": [
-   "operations",
-   "excel",
-   "process improvement",
-   "workflow",
-   "chargeback",
-   "pide LATAM"
-  ],
-  "first_seen": "2026-12-14T16:14:01Z"
- },
- {
-  "id": "himalayas:https://himalayas.app/companies/lumimeds/jobs/payment-operations-specialist-latam",
-  "source": "himalayas",
-  "source_name": "Himalayas",
-  "source_home": "https://himalayas.app",
-  "title": "Payment Operations Specialist - LATAM",
-  "company": "LumiMeds",
-  "url": "https://himalayas.app/companies/lumimeds/jobs/payment-operations-specialist-latam?utm_source=api",
-  "published": "2026-11-19T17:01:51Z",
-  "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
-  "modality": "remote",
-  "scope": "international",
-  "job_type": "Full Time",
-  "full_time": true,
-  "score": 73,
-  "why": [
-   "operations",
-   "excel",
-   "process improvement",
-   "workflow",
-   "chargeback",
    "pide LATAM"
   ],
   "first_seen": "2026-12-14T16:14:01Z"
@@ -2125,122 +1717,6 @@
   "first_seen": "2026-12-14T16:14:01Z"
  },
  {
-  "id": "himalayas:https://himalayas.app/companies/cobalto-talent/jobs/05_full-charge-bookkeeper-ai-assisted",
-  "source": "himalayas",
-  "source_name": "Himalayas",
-  "source_home": "https://himalayas.app",
-  "title": "05_Full-Charge Bookkeeper (AI-Assisted)",
-  "company": "Cobalto Talent",
-  "url": "https://himalayas.app/companies/cobalto-talent/jobs/05_full-charge-bookkeeper-ai-assisted?utm_source=api",
-  "published": "2026-11-19T17:00:39Z",
-  "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), French Guiana, Greenland, Grenada, Guadeloupe, Guatemala, Guyana, Haiti, Honduras, Jamaica, Martinique, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Barthélemy, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, Sint Maarten (Dutch part), Suriname, Trinidad and Tobago, Turks and Caicos Islands, United States, United States Minor Outlying Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
-  "modality": "remote",
-  "scope": "international",
-  "job_type": "Full Time",
-  "full_time": true,
-  "score": 80,
-  "why": [
-   "bookkeep",
-   "excel",
-   "google sheets",
-   "reconcil",
-   "concilia",
-   "invoic",
-   "automat",
-   "process improvement",
-   "workflow",
-   "collections",
-   "quickbooks",
-   "xero",
-   "pide LATAM"
-  ],
-  "first_seen": "2026-12-14T16:14:01Z"
- },
- {
-  "id": "himalayas:https://himalayas.app/companies/neowork/jobs/bookkeeper-6463359884",
-  "source": "himalayas",
-  "source_name": "Himalayas",
-  "source_home": "https://himalayas.app",
-  "title": "Bookkeeper",
-  "company": "NeoWork",
-  "url": "https://himalayas.app/companies/neowork/jobs/bookkeeper-6463359884?utm_source=api",
-  "published": "2026-11-19T17:06:54Z",
-  "location": "Argentina",
-  "modality": "remote",
-  "scope": "international",
-  "job_type": "Full Time",
-  "full_time": true,
-  "score": 61,
-  "why": [
-   "bookkeep",
-   "reconcil",
-   "concilia",
-   "quickbooks",
-   "xero",
-   "pide LATAM"
-  ],
-  "first_seen": "2026-12-14T16:14:01Z"
- },
- {
-  "id": "himalayas:https://himalayas.app/companies/pearl-talent/jobs/remote-bookkeeper-us-hours-5089571852",
-  "source": "himalayas",
-  "source_name": "Himalayas",
-  "source_home": "https://himalayas.app",
-  "title": "Remote Bookkeeper (US Hours)",
-  "company": "Pearl Talent",
-  "url": "https://himalayas.app/companies/pearl-talent/jobs/remote-bookkeeper-us-hours-5089571852?utm_source=api",
-  "published": "2026-11-19T18:11:42Z",
-  "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Kenya, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Philippines, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Africa, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
-  "modality": "remote",
-  "scope": "international",
-  "job_type": "Full Time",
-  "full_time": true,
-  "score": 80,
-  "why": [
-   "bookkeep",
-   "excel",
-   "google sheets",
-   "reconcil",
-   "concilia",
-   "invoic",
-   "spreadsheet",
-   "collections",
-   "netsuite",
-   "quickbooks",
-   "xero",
-   "pide LATAM"
-  ],
-  "first_seen": "2026-12-14T16:14:01Z"
- },
- {
-  "id": "himalayas:https://himalayas.app/companies/wing-assistant/jobs/bookkeeper-mexico-6017660756",
-  "source": "himalayas",
-  "source_name": "Himalayas",
-  "source_home": "https://himalayas.app",
-  "title": "Bookkeeper (Mexico)",
-  "company": "Wing Assistant",
-  "url": "https://himalayas.app/companies/wing-assistant/jobs/bookkeeper-mexico-6017660756?utm_source=api",
-  "published": "2026-11-19T18:07:42Z",
-  "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
-  "modality": "remote",
-  "scope": "international",
-  "job_type": "Full Time",
-  "full_time": true,
-  "score": 74,
-  "why": [
-   "bookkeep",
-   "excel",
-   "reconcil",
-   "concilia",
-   "invoic",
-   "spreadsheet",
-   "collections",
-   "quickbooks",
-   "pide LATAM"
-  ],
-  "first_seen": "2026-12-14T16:14:01Z"
- },
- {
   "id": "himalayas:https://himalayas.app/companies/ataraxis-management/jobs/healthcare-virtual-assistant-mental-health-practice-remote-5672943540",
   "source": "himalayas",
   "source_name": "Himalayas",
@@ -2258,30 +1734,6 @@
   "why": [
    "virtual assistant",
    "excel",
-   "pide LATAM"
-  ],
-  "first_seen": "2026-12-15T12:40:03Z"
- },
- {
-  "id": "himalayas:https://himalayas.app/companies/pavago/jobs/legal-assistant-439024930",
-  "source": "himalayas",
-  "source_name": "Himalayas",
-  "source_home": "https://himalayas.app",
-  "title": "Legal Assistant",
-  "company": "Pavago",
-  "url": "https://himalayas.app/companies/pavago/jobs/legal-assistant-439024930?utm_source=api",
-  "published": "2026-11-19T18:15:00Z",
-  "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Montserrat, Nicaragua, Pakistan, Panama, Paraguay, Peru, Philippines, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Africa, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
-  "modality": "remote",
-  "scope": "international",
-  "job_type": "Full Time",
-  "full_time": true,
-  "score": 53,
-  "why": [
-   "assistant",
-   "excel",
-   "invoic",
-   "workflow",
    "pide LATAM"
   ],
   "first_seen": "2026-12-15T12:40:03Z"
@@ -2354,29 +1806,6 @@
    "pide LATAM"
   ],
   "first_seen": "2026-12-14T16:14:01Z"
- },
- {
-  "id": "himalayas:https://himalayas.app/companies/wing-assistant/jobs/healthcare-virtual-assistant-mexico",
-  "source": "himalayas",
-  "source_name": "Himalayas",
-  "source_home": "https://himalayas.app",
-  "title": "Healthcare Virtual Assistant (Mexico)",
-  "company": "Wing Assistant",
-  "url": "https://himalayas.app/companies/wing-assistant/jobs/healthcare-virtual-assistant-mexico?utm_source=api",
-  "published": "2026-11-19T18:07:42Z",
-  "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
-  "modality": "remote",
-  "scope": "international",
-  "job_type": "Full Time",
-  "full_time": true,
-  "score": 66,
-  "why": [
-   "virtual assistant",
-   "excel",
-   "erp",
-   "pide LATAM"
-  ],
-  "first_seen": "2026-12-16T06:32:56Z"
  },
  {
   "id": "himalayas:https://himalayas.app/companies/hireboost/jobs/operations-specialist",
@@ -2580,30 +2009,6 @@
   "first_seen": "2026-12-19T06:09:55Z"
  },
  {
-  "id": "himalayas:https://himalayas.app/companies/we-clone-you/jobs/virtual-assistant-performance-marketing-specialist",
-  "source": "himalayas",
-  "source_name": "Himalayas",
-  "source_home": "https://himalayas.app",
-  "title": "Virtual Assistant - Performance Marketing Specialist",
-  "company": "We Clone You",
-  "url": "https://himalayas.app/companies/we-clone-you/jobs/virtual-assistant-performance-marketing-specialist?utm_source=api",
-  "published": "2026-11-19T18:15:14Z",
-  "location": "Argentina",
-  "modality": "remote",
-  "scope": "international",
-  "job_type": "Full Time",
-  "full_time": true,
-  "score": 70,
-  "why": [
-   "virtual assistant",
-   "excel",
-   "google sheets",
-   "erp",
-   "pide LATAM"
-  ],
-  "first_seen": "2026-12-19T06:09:55Z"
- },
- {
   "id": "jobicy:163186",
   "source": "jobicy",
   "source_name": "Jobicy",
@@ -2671,52 +2076,6 @@
    "executive assistant",
    "operations",
    "excel",
-   "pide LATAM"
-  ],
-  "first_seen": "2026-12-19T16:59:40Z"
- },
- {
-  "id": "himalayas:https://himalayas.app/companies/wing-assistant/jobs/executive-assistant-founders-associate-bilingual-latam",
-  "source": "himalayas",
-  "source_name": "Himalayas",
-  "source_home": "https://himalayas.app",
-  "title": "Executive Assistant & Founders Associate (Bilingual - LATAM)",
-  "company": "Wing Assistant",
-  "url": "https://himalayas.app/companies/wing-assistant/jobs/executive-assistant-founders-associate-bilingual-latam?utm_source=api",
-  "published": "2026-11-19T18:07:17Z",
-  "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
-  "modality": "remote",
-  "scope": "international",
-  "job_type": "Full Time",
-  "full_time": true,
-  "score": 72,
-  "why": [
-   "executive assistant",
-   "erp",
-   "invoic",
-   "workflow",
-   "pide LATAM"
-  ],
-  "first_seen": "2026-12-19T16:59:40Z"
- },
- {
-  "id": "himalayas:https://himalayas.app/companies/hyre/jobs/general-virtual-assistant",
-  "source": "himalayas",
-  "source_name": "Himalayas",
-  "source_home": "https://himalayas.app",
-  "title": "General Virtual Assistant",
-  "company": "Hyre",
-  "url": "https://himalayas.app/companies/hyre/jobs/general-virtual-assistant?utm_source=api",
-  "published": "2026-11-19T17:02:23Z",
-  "location": "Argentina, Brazil, Cameroon, Colombia, Guatemala, India, Kenya, Mexico, Pakistan, Peru, Philippines, South Africa, Venezuela",
-  "modality": "remote",
-  "scope": "international",
-  "job_type": "Full Time",
-  "full_time": true,
-  "score": 59,
-  "why": [
-   "virtual assistant",
-   "invoic",
    "pide LATAM"
   ],
   "first_seen": "2026-12-19T16:59:40Z"
