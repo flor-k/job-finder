@@ -2169,5 +2169,60 @@
    "pide LATAM"
   ],
   "first_seen": "2026-12-20T01:54:11Z"
+ },
+ {
+  "id": "himalayas:https://himalayas.app/companies/shift-markets/jobs/financial-operations-associate",
+  "source": "himalayas",
+  "source_name": "Himalayas",
+  "source_home": "https://himalayas.app",
+  "title": "Financial Operations Associate",
+  "company": "Shift Markets",
+  "url": "https://himalayas.app/companies/shift-markets/jobs/financial-operations-associate?utm_source=api",
+  "published": "2026-12-20T05:59:05Z",
+  "location": "Argentina, Brazil, Chile, Mexico, Peru, Philippines, South Africa, Uruguay",
+  "modality": "remote",
+  "scope": "international",
+  "job_type": "Full Time",
+  "full_time": true,
+  "score": 95,
+  "why": [
+   "operations associate",
+   "excel",
+   "sql",
+   "erp",
+   "reconcil",
+   "concilia",
+   "automat",
+   "process improvement",
+   "workflow",
+   "pide LATAM"
+  ],
+  "first_seen": "2026-12-20T08:04:29Z"
+ },
+ {
+  "id": "jobicy:146254",
+  "source": "jobicy",
+  "source_name": "Jobicy",
+  "source_home": "https://jobicy.com",
+  "title": "Atlassian Administrator 1726",
+  "company": "Softgic",
+  "url": "https://jobicy.com/jobs/146254-atlassian-administrator-1726",
+  "published": "2026-12-20T02:46:03Z",
+  "location": "Anywhere",
+  "modality": "remote",
+  "scope": "international",
+  "job_type": "Full-Time",
+  "full_time": true,
+  "score": 62,
+  "why": [
+   "administrator",
+   "excel",
+   "sql",
+   "python",
+   "erp",
+   "automat",
+   "workflow"
+  ],
+  "first_seen": "2026-12-20T08:04:29Z"
  }
 ]
