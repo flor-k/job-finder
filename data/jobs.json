@@ -1379,29 +1379,6 @@
   "first_seen": "2026-12-14T16:14:01Z"
  },
  {
-  "id": "himalayas:https://himalayas.app/companies/hireboost/jobs/learning-operations-specialist",
-  "source": "himalayas",
-  "source_name": "Himalayas",
-  "source_home": "https://himalayas.app",
-  "title": "Learning Operations Specialist",
-  "company": "HireBoost",
-  "url": "https://himalayas.app/companies/hireboost/jobs/learning-operations-specialist?utm_source=api",
-  "published": "2026-11-20T19:01:33Z",
-  "location": "Argentina, Brazil, Chile, Colombia, Costa Rica",
-  "modality": "remote",
-  "scope": "international",
-  "job_type": "Full Time",
-  "full_time": true,
-  "score": 63,
-  "why": [
-   "operations",
-   "process improvement",
-   "workflow",
-   "pide LATAM"
-  ],
-  "first_seen": "2026-12-14T16:14:01Z"
- },
- {
   "id": "himalayas:https://himalayas.app/companies/ourassistants/jobs/logistics-coordinator-latam",
   "source": "himalayas",
   "source_name": "Himalayas",
