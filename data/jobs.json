@@ -2224,5 +2224,30 @@
    "workflow"
   ],
   "first_seen": "2026-12-20T08:04:29Z"
+ },
+ {
+  "id": "himalayas:https://himalayas.app/companies/doorstead/jobs/support-coordinator",
+  "source": "himalayas",
+  "source_name": "Himalayas",
+  "source_home": "https://himalayas.app",
+  "title": "Support Coordinator",
+  "company": "Doorstead",
+  "url": "https://himalayas.app/companies/doorstead/jobs/support-coordinator?utm_source=api",
+  "published": "2026-12-20T13:27:50Z",
+  "location": "Argentina",
+  "modality": "remote",
+  "scope": "international",
+  "job_type": "Full Time",
+  "full_time": true,
+  "score": 55,
+  "why": [
+   "coordinator",
+   "excel",
+   "automat",
+   "process improvement",
+   "workflow",
+   "pide LATAM"
+  ],
+  "first_seen": "2026-12-20T14:30:48Z"
  }
 ]
