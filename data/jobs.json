@@ -1534,30 +1534,6 @@
   "first_seen": "2026-12-14T16:14:01Z"
  },
  {
-  "id": "himalayas:https://himalayas.app/companies/we-are-tims/jobs/asistente-virtual-administrativo",
-  "source": "himalayas",
-  "source_name": "Himalayas",
-  "source_home": "https://himalayas.app",
-  "title": "Asistente Virtual Administrativo",
-  "company": "We are Tims",
-  "url": "https://himalayas.app/companies/we-are-tims/jobs/asistente-virtual-administrativo?utm_source=api",
-  "published": "2026-11-21T18:08:49Z",
-  "location": "Argentina, Colombia, Peru, Venezuela",
-  "modality": "remote",
-  "scope": "international",
-  "job_type": "Full Time",
-  "full_time": true,
-  "score": 71,
-  "why": [
-   "administrativ",
-   "asistente",
-   "excel",
-   "erp",
-   "pide LATAM"
-  ],
-  "first_seen": "2026-12-14T16:14:01Z"
- },
- {
   "id": "himalayas:https://himalayas.app/companies/motum/jobs/payroll-billing-coordinator",
   "source": "himalayas",
   "source_name": "Himalayas",
@@ -1941,28 +1917,6 @@
   "first_seen": "2026-12-19T06:09:55Z"
  },
  {
-  "id": "himalayas:https://himalayas.app/companies/hirescout-inc/jobs/philippines-virtual-assistant-for-active-pooling",
-  "source": "himalayas",
-  "source_name": "Himalayas",
-  "source_home": "https://himalayas.app",
-  "title": "(Philippines) - Virtual Assistant: For Active Pooling",
-  "company": "HireScout, Inc.",
-  "url": "https://himalayas.app/companies/hirescout-inc/jobs/philippines-virtual-assistant-for-active-pooling?utm_source=api",
-  "published": "2026-11-21T18:09:27Z",
-  "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Philippines, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
-  "modality": "remote",
-  "scope": "international",
-  "job_type": "Full Time",
-  "full_time": true,
-  "score": 61,
-  "why": [
-   "virtual assistant",
-   "excel",
-   "pide LATAM"
-  ],
-  "first_seen": "2026-12-19T06:09:55Z"
- },
- {
   "id": "jobicy:163186",
   "source": "jobicy",
   "source_name": "Jobicy",
@@ -2221,6 +2175,28 @@
   "score": 61,
   "why": [
    "virtual assistant",
+   "excel",
+   "pide LATAM"
+  ],
+  "first_seen": "2026-12-14T16:14:01Z"
+ },
+ {
+  "id": "himalayas:https://himalayas.app/companies/hypr-service/jobs/latam-real-estate-virtual-executive-assistant",
+  "source": "himalayas",
+  "source_name": "Himalayas",
+  "source_home": "https://himalayas.app",
+  "title": "[LATAM] Real Estate Virtual Executive Assistant",
+  "company": "HYPR Service",
+  "url": "https://himalayas.app/companies/hypr-service/jobs/latam-real-estate-virtual-executive-assistant?utm_source=api",
+  "published": "2026-12-21T19:32:04Z",
+  "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guadeloupe, Guatemala, Guyana, Haiti, Honduras, Jamaica, Martinique, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Barthélemy, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Vincent and the Grenadines, Sint Maarten (Dutch part), South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
+  "modality": "remote",
+  "scope": "international",
+  "job_type": "Full Time",
+  "full_time": true,
+  "score": 66,
+  "why": [
+   "executive assistant",
    "excel",
    "pide LATAM"
   ],
