@@ -503,29 +503,6 @@
   "first_seen": "2026-12-14T16:14:01Z"
  },
  {
-  "id": "himalayas:https://himalayas.app/companies/syneos-health-india-private-limited/jobs/research-nursing-project-coordinator-9091175590",
-  "source": "himalayas",
-  "source_name": "Himalayas",
-  "source_home": "https://himalayas.app",
-  "title": "Research Nursing Project Coordinator",
-  "company": "Syneos Health India Private Limited",
-  "url": "https://himalayas.app/companies/syneos-health-india-private-limited/jobs/research-nursing-project-coordinator-9091175590?utm_source=api",
-  "published": "2026-11-21T12:41:41Z",
-  "location": "Argentina",
-  "modality": "remote",
-  "scope": "international",
-  "job_type": "Full Time",
-  "full_time": true,
-  "score": 46,
-  "why": [
-   "coordinator",
-   "excel",
-   "erp",
-   "pide LATAM"
-  ],
-  "first_seen": "2026-12-14T16:14:01Z"
- },
- {
   "id": "himalayas:https://himalayas.app/companies/veta-virtual/jobs/property-management-assistant",
   "source": "himalayas",
   "source_name": "Himalayas",
