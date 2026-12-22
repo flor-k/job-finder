@@ -2177,5 +2177,28 @@
    "pide LATAM"
   ],
   "first_seen": "2026-12-14T16:14:01Z"
+ },
+ {
+  "id": "jobicy:170409",
+  "source": "jobicy",
+  "source_name": "Jobicy",
+  "source_home": "https://jobicy.com",
+  "title": "Risk Operations Analyst, Americas",
+  "company": "Nivoda",
+  "url": "https://jobicy.com/jobs/170409-risk-operations-analyst-americas",
+  "published": "2026-12-22T08:05:19Z",
+  "location": "Brazil",
+  "modality": "remote",
+  "scope": "international",
+  "job_type": "Full-Time",
+  "full_time": true,
+  "score": 64,
+  "why": [
+   "operations",
+   "automat",
+   "spreadsheet",
+   "pide LATAM"
+  ],
+  "first_seen": "2026-12-22T11:31:20Z"
  }
 ]
