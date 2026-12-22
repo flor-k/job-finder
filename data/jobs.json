@@ -140,29 +140,6 @@
   "first_seen": "2026-12-14T16:14:01Z"
  },
  {
-  "id": "wwr:https://weworkremotely.com/remote-jobs/maven-clinic-executive-assistant",
-  "source": "weworkremotely",
-  "source_name": "We Work Remotely",
-  "source_home": "https://weworkremotely.com",
-  "title": "Executive Assistant",
-  "company": "Maven Clinic",
-  "url": "https://weworkremotely.com/remote-jobs/maven-clinic-executive-assistant?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-  "published": "2026-11-22T18:32:30Z",
-  "location": "Anywhere in the World, 🇺🇸 United States of America",
-  "modality": "remote",
-  "scope": "international",
-  "job_type": "Full-Time",
-  "full_time": true,
-  "score": 63,
-  "why": [
-   "executive assistant",
-   "erp",
-   "process improvement",
-   "workflow"
-  ],
-  "first_seen": "2026-12-14T16:14:01Z"
- },
- {
   "id": "wwr:https://weworkremotely.com/remote-jobs/samsara-contract-and-billing-specialist-usa",
   "source": "weworkremotely",
   "source_name": "We Work Remotely",
@@ -2200,5 +2177,53 @@
    "pide LATAM"
   ],
   "first_seen": "2026-12-22T11:31:20Z"
+ },
+ {
+  "id": "remoteok:1139364",
+  "source": "remoteok",
+  "source_name": "Remote OK",
+  "source_home": "https://remoteok.com",
+  "title": "Loan Coordinator",
+  "company": "Pavago",
+  "url": "https://remoteOK.com/remote-jobs/remote-loan-coordinator-pavago-1139364",
+  "published": "2026-12-21T16:00:09Z",
+  "location": "",
+  "modality": "remote",
+  "scope": "international",
+  "job_type": "salesforce recruiter coordinator video finance exec ops full time",
+  "full_time": true,
+  "score": 39,
+  "why": [
+   "coordinator",
+   "excel",
+   "process improvement",
+   "workflow"
+  ],
+  "first_seen": "2026-12-22T19:17:03Z"
+ },
+ {
+  "id": "himalayas:https://himalayas.app/companies/job-duck/jobs/v105c-legal-assistant-legal-administrative-case-coordinator",
+  "source": "himalayas",
+  "source_name": "Himalayas",
+  "source_home": "https://himalayas.app",
+  "title": "V105C - Legal Assistant | Legal Administrative & Case Coordinator",
+  "company": "Job Duck",
+  "url": "https://himalayas.app/companies/job-duck/jobs/v105c-legal-assistant-legal-administrative-case-coordinator?utm_source=api",
+  "published": "2026-12-22T12:07:30Z",
+  "location": "Argentina, Chile, Colombia, El Salvador, Honduras, Mexico, Peru, United States",
+  "modality": "remote",
+  "scope": "international",
+  "job_type": "Full Time",
+  "full_time": true,
+  "score": 71,
+  "why": [
+   "administrative",
+   "assistant",
+   "coordinator",
+   "excel",
+   "erp",
+   "pide LATAM"
+  ],
+  "first_seen": "2026-12-14T16:14:01Z"
  }
 ]
