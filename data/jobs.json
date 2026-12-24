@@ -2372,5 +2372,52 @@
    "pide LATAM"
   ],
   "first_seen": "2026-12-14T16:14:01Z"
+ },
+ {
+  "id": "himalayas:https://himalayas.app/companies/job-duck/jobs/v105c-legal-assistant-client-case-coordinator",
+  "source": "himalayas",
+  "source_name": "Himalayas",
+  "source_home": "https://himalayas.app",
+  "title": "V105C - Legal Assistant - Client Case Coordinator",
+  "company": "Job Duck",
+  "url": "https://himalayas.app/companies/job-duck/jobs/v105c-legal-assistant-client-case-coordinator?utm_source=api",
+  "published": "2026-12-05T08:07:55Z",
+  "location": "Argentina, Chile, Colombia, El Salvador, Honduras, Mexico, Peru",
+  "modality": "remote",
+  "scope": "international",
+  "job_type": "Full Time",
+  "full_time": true,
+  "score": 49,
+  "why": [
+   "assistant",
+   "coordinator",
+   "excel",
+   "workflow",
+   "pide LATAM"
+  ],
+  "first_seen": "2026-12-24T07:24:34Z"
+ },
+ {
+  "id": "himalayas:https://himalayas.app/companies/worldwide-clinical-trials/jobs/associate-ii-tmf-operations-latam-remote",
+  "source": "himalayas",
+  "source_name": "Himalayas",
+  "source_home": "https://himalayas.app",
+  "title": "Associate II, TMF Operations - LATAM - Remote",
+  "company": "Worldwide Clinical Trials",
+  "url": "https://himalayas.app/companies/worldwide-clinical-trials/jobs/associate-ii-tmf-operations-latam-remote?utm_source=api",
+  "published": "2026-12-12T14:14:37Z",
+  "location": "Argentina, Brazil, Mexico",
+  "modality": "remote",
+  "scope": "international",
+  "job_type": "Full Time",
+  "full_time": true,
+  "score": 66,
+  "why": [
+   "operations",
+   "excel",
+   "erp",
+   "pide LATAM"
+  ],
+  "first_seen": "2026-12-24T07:24:34Z"
  }
 ]
