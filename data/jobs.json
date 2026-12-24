@@ -2419,5 +2419,77 @@
    "pide LATAM"
   ],
   "first_seen": "2026-12-24T07:24:34Z"
+ },
+ {
+  "id": "himalayas:https://himalayas.app/companies/engageware/jobs/marketing-operations-specialist",
+  "source": "himalayas",
+  "source_name": "Himalayas",
+  "source_home": "https://himalayas.app",
+  "title": "Marketing Operations Specialist",
+  "company": "Engageware",
+  "url": "https://himalayas.app/companies/engageware/jobs/marketing-operations-specialist?utm_source=api",
+  "published": "2026-12-24T08:07:46Z",
+  "location": "Argentina",
+  "modality": "remote",
+  "scope": "international",
+  "job_type": "Full Time",
+  "full_time": true,
+  "score": 74,
+  "why": [
+   "operations",
+   "power bi",
+   "erp",
+   "automat",
+   "workflow",
+   "pide LATAM"
+  ],
+  "first_seen": "2026-12-24T15:40:59Z"
+ },
+ {
+  "id": "himalayas:https://himalayas.app/companies/work-better-now/jobs/hubspot-crm-administrator",
+  "source": "himalayas",
+  "source_name": "Himalayas",
+  "source_home": "https://himalayas.app",
+  "title": "HubSpot CRM Administrator",
+  "company": "Work Better Now",
+  "url": "https://himalayas.app/companies/work-better-now/jobs/hubspot-crm-administrator?utm_source=api",
+  "published": "2026-12-24T11:18:29Z",
+  "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guadeloupe, Guatemala, Guyana, Haiti, Honduras, Jamaica, Martinique, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Barthélemy, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Vincent and the Grenadines, Sint Maarten (Dutch part), South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
+  "modality": "remote",
+  "scope": "international",
+  "job_type": "Full Time",
+  "full_time": true,
+  "score": 55,
+  "why": [
+   "administrator",
+   "excel",
+   "automat",
+   "workflow",
+   "pide LATAM"
+  ],
+  "first_seen": "2026-12-24T15:40:59Z"
+ },
+ {
+  "id": "himalayas:https://himalayas.app/companies/wing-assistant/jobs/healthcare-virtual-assistant-mexico-affiliate-job-post",
+  "source": "himalayas",
+  "source_name": "Himalayas",
+  "source_home": "https://himalayas.app",
+  "title": "Healthcare Virtual Assistant - Mexico (affiliate job post)",
+  "company": "Wing Assistant",
+  "url": "https://himalayas.app/companies/wing-assistant/jobs/healthcare-virtual-assistant-mexico-affiliate-job-post?utm_source=api",
+  "published": "2026-12-02T16:58:26Z",
+  "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
+  "modality": "remote",
+  "scope": "international",
+  "job_type": "Full Time",
+  "full_time": true,
+  "score": 66,
+  "why": [
+   "virtual assistant",
+   "excel",
+   "erp",
+   "pide LATAM"
+  ],
+  "first_seen": "2026-12-24T15:40:59Z"
  }
 ]
