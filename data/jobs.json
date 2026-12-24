@@ -2491,5 +2491,73 @@
    "pide LATAM"
   ],
   "first_seen": "2026-12-24T15:40:59Z"
+ },
+ {
+  "id": "himalayas:https://himalayas.app/companies/job-duck/jobs/v105-legal-client-services-assistant",
+  "source": "himalayas",
+  "source_name": "Himalayas",
+  "source_home": "https://himalayas.app",
+  "title": "V105 - Legal Client Services Assistant",
+  "company": "Job Duck",
+  "url": "https://himalayas.app/companies/job-duck/jobs/v105-legal-client-services-assistant?utm_source=api",
+  "published": "2026-12-24T18:36:42Z",
+  "location": "Argentina, Chile, Colombia, El Salvador, Honduras, Mexico, Peru, United States",
+  "modality": "remote",
+  "scope": "international",
+  "job_type": "Full Time",
+  "full_time": true,
+  "score": 54,
+  "why": [
+   "assistant",
+   "excel",
+   "erp",
+   "workflow",
+   "pide LATAM"
+  ],
+  "first_seen": "2026-12-24T21:17:15Z"
+ },
+ {
+  "id": "himalayas:https://himalayas.app/companies/any-where-talent/jobs/investor-relations-coordinator",
+  "source": "himalayas",
+  "source_name": "Himalayas",
+  "source_home": "https://himalayas.app",
+  "title": "Investor Relations Coordinator",
+  "company": "Any Where Talent",
+  "url": "https://himalayas.app/companies/any-where-talent/jobs/investor-relations-coordinator?utm_source=api",
+  "published": "2026-12-24T19:31:45Z",
+  "location": "Argentina, Bolivia, Brazil, Chile, Colombia, Ecuador, Falkland Islands (Malvinas), French Guiana, Guyana, Mexico, Paraguay, Peru, Suriname, Uruguay, Venezuela",
+  "modality": "remote",
+  "scope": "international",
+  "job_type": "Full Time",
+  "full_time": true,
+  "score": 38,
+  "why": [
+   "coordinator",
+   "workflow",
+   "pide LATAM"
+  ],
+  "first_seen": "2026-12-14T16:14:01Z"
+ },
+ {
+  "id": "himalayas:https://himalayas.app/companies/ataraxis-management/jobs/healthcare-virtual-assistant-bilingual-remote-2182705678",
+  "source": "himalayas",
+  "source_name": "Himalayas",
+  "source_home": "https://himalayas.app",
+  "title": "Healthcare Virtual Assistant (Bilingual | Remote)",
+  "company": "Ataraxis Management",
+  "url": "https://himalayas.app/companies/ataraxis-management/jobs/healthcare-virtual-assistant-bilingual-remote-2182705678?utm_source=api",
+  "published": "2026-12-24T19:30:59Z",
+  "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Kenya, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Philippines, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
+  "modality": "remote",
+  "scope": "international",
+  "job_type": "Full Time",
+  "full_time": true,
+  "score": 61,
+  "why": [
+   "virtual assistant",
+   "excel",
+   "pide LATAM"
+  ],
+  "first_seen": "2026-12-14T16:14:01Z"
  }
 ]
