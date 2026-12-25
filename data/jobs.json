@@ -2627,5 +2627,32 @@
    "pide LATAM"
   ],
   "first_seen": "2026-12-25T02:32:11Z"
+ },
+ {
+  "id": "jobicy:171400",
+  "source": "jobicy",
+  "source_name": "Jobicy",
+  "source_home": "https://jobicy.com",
+  "title": "Operations Analyst",
+  "company": "Caylent",
+  "url": "https://jobicy.com/jobs/171400-operations-analyst-5",
+  "published": "2026-12-25T05:13:09Z",
+  "location": "Argentina",
+  "modality": "remote",
+  "scope": "international",
+  "job_type": "Full-Time",
+  "full_time": true,
+  "score": 84,
+  "why": [
+   "operations",
+   "excel",
+   "google sheets",
+   "power bi",
+   "erp",
+   "automat",
+   "workflow",
+   "pide LATAM"
+  ],
+  "first_seen": "2026-12-25T10:25:14Z"
  }
 ]
