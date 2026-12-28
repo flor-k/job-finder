@@ -1323,32 +1323,6 @@
   "first_seen": "2026-12-14T16:14:01Z"
  },
  {
-  "id": "himalayas:https://himalayas.app/companies/my-hero-va/jobs/business-operations-growth-manager",
-  "source": "himalayas",
-  "source_name": "Himalayas",
-  "source_home": "https://himalayas.app",
-  "title": "Business Operations & Growth Manager",
-  "company": "My Hero VA",
-  "url": "https://himalayas.app/companies/my-hero-va/jobs/business-operations-growth-manager?utm_source=api",
-  "published": "2026-11-28T00:38:47Z",
-  "location": "Argentina",
-  "modality": "remote",
-  "scope": "international",
-  "job_type": "Full Time",
-  "full_time": true,
-  "score": 83,
-  "why": [
-   "operations",
-   "excel",
-   "automat",
-   "process improvement",
-   "workflow",
-   "spreadsheet",
-   "pide LATAM"
-  ],
-  "first_seen": "2026-12-14T16:14:01Z"
- },
- {
   "id": "himalayas:https://himalayas.app/companies/adaptive-teams/jobs/amazon-operations-manager-fully-remote-8770080418",
   "source": "himalayas",
   "source_name": "Himalayas",
@@ -1705,29 +1679,6 @@
    "pide LATAM"
   ],
   "first_seen": "2026-12-18T15:44:40Z"
- },
- {
-  "id": "himalayas:https://himalayas.app/companies/valatam/jobs/administrative-associate-latam-2726060105",
-  "source": "himalayas",
-  "source_name": "Himalayas",
-  "source_home": "https://himalayas.app",
-  "title": "Administrative Associate - LATAM",
-  "company": "Valatam",
-  "url": "https://himalayas.app/companies/valatam/jobs/administrative-associate-latam-2726060105?utm_source=api",
-  "published": "2026-11-28T00:21:37Z",
-  "location": "Argentina, Colombia, Ecuador, Guatemala, Nicaragua, Venezuela",
-  "modality": "remote",
-  "scope": "international",
-  "job_type": "Full Time",
-  "full_time": true,
-  "score": 69,
-  "why": [
-   "administrative",
-   "excel",
-   "workflow",
-   "pide LATAM"
-  ],
-  "first_seen": "2026-12-19T06:09:55Z"
  },
  {
   "id": "jobicy:163186",
@@ -2582,5 +2533,49 @@
    "pide LATAM"
   ],
   "first_seen": "2026-12-27T14:30:28Z"
+ },
+ {
+  "id": "wwr:https://weworkremotely.com/remote-jobs/lc-group-remote-event-operations-specialist",
+  "source": "weworkremotely",
+  "source_name": "We Work Remotely",
+  "source_home": "https://weworkremotely.com",
+  "title": "Remote Event Operations Specialist",
+  "company": "LC GROUP",
+  "url": "https://weworkremotely.com/remote-jobs/lc-group-remote-event-operations-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+  "published": "2026-12-28T00:40:22Z",
+  "location": "Anywhere in the World",
+  "modality": "remote",
+  "scope": "international",
+  "job_type": "Full-Time",
+  "full_time": true,
+  "score": 45,
+  "why": [
+   "operations"
+  ],
+  "first_seen": "2026-12-28T06:19:02Z"
+ },
+ {
+  "id": "himalayas:https://himalayas.app/companies/augo/jobs/e-commerce-executive-assistant",
+  "source": "himalayas",
+  "source_name": "Himalayas",
+  "source_home": "https://himalayas.app",
+  "title": "E-commerce Executive Assistant",
+  "company": "AUGO",
+  "url": "https://himalayas.app/companies/augo/jobs/e-commerce-executive-assistant?utm_source=api",
+  "published": "2026-12-28T05:33:54Z",
+  "location": "Argentina, Colombia, Mexico, Philippines",
+  "modality": "remote",
+  "scope": "international",
+  "job_type": "Full Time",
+  "full_time": true,
+  "score": 72,
+  "why": [
+   "executive assistant",
+   "google sheets",
+   "process improvement",
+   "spreadsheet",
+   "pide LATAM"
+  ],
+  "first_seen": "2026-12-28T06:19:02Z"
  }
 ]
