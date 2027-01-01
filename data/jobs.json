@@ -275,29 +275,6 @@
   "first_seen": "2026-12-14T16:14:01Z"
  },
  {
-  "id": "himalayas:https://himalayas.app/companies/insideoutvas/jobs/executive-assistant-job-id-ramcel1ea",
-  "source": "himalayas",
-  "source_name": "Himalayas",
-  "source_home": "https://himalayas.app",
-  "title": "Executive Assistant (Job ID: RAMCEL1EA)",
-  "company": "InsideOutVAS",
-  "url": "https://himalayas.app/companies/insideoutvas/jobs/executive-assistant-job-id-ramcel1ea?utm_source=api",
-  "published": "2026-12-01T19:27:58Z",
-  "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Africa, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
-  "modality": "remote",
-  "scope": "international",
-  "job_type": "Full Time",
-  "full_time": true,
-  "score": 69,
-  "why": [
-   "executive assistant",
-   "excel",
-   "workflow",
-   "pide LATAM"
-  ],
-  "first_seen": "2026-12-14T16:14:01Z"
- },
- {
   "id": "himalayas:https://himalayas.app/companies/freedup/jobs/executive-assistant-to-a-real-estate-investor-business-support-374916426",
   "source": "himalayas",
   "source_name": "Himalayas",
@@ -793,28 +770,6 @@
   "first_seen": "2026-12-14T16:14:01Z"
  },
  {
-  "id": "himalayas:https://himalayas.app/companies/uprospect/jobs/gtm-executive-assistant-1-5k-1-9k-usd-base-monthly-remote-exciting-ai-n",
-  "source": "himalayas",
-  "source_name": "Himalayas",
-  "source_home": "https://himalayas.app",
-  "title": "GTM Executive Assistant | $1.5K - 1.9K USD Base monthly + Remote | Exciting AI-n",
-  "company": "UPROSPECT",
-  "url": "https://himalayas.app/companies/uprospect/jobs/gtm-executive-assistant-1-5k-1-9k-usd-base-monthly-remote-exciting-ai-n?utm_source=api",
-  "published": "2026-12-01T22:47:22Z",
-  "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
-  "modality": "remote",
-  "scope": "international",
-  "job_type": "Full Time",
-  "full_time": true,
-  "score": 63,
-  "why": [
-   "executive assistant",
-   "workflow",
-   "pide LATAM"
-  ],
-  "first_seen": "2026-12-14T16:14:01Z"
- },
- {
   "id": "himalayas:https://himalayas.app/companies/hire-overseas/jobs/personal-executive-assistant-bbs858",
   "source": "himalayas",
   "source_name": "Himalayas",
@@ -903,31 +858,6 @@
    "erp",
    "automat",
    "zapier",
-   "pide LATAM"
-  ],
-  "first_seen": "2026-12-14T16:14:01Z"
- },
- {
-  "id": "himalayas:https://himalayas.app/companies/gowithpurple/jobs/executive-virtual-assistant-remote-latam-only",
-  "source": "himalayas",
-  "source_name": "Himalayas",
-  "source_home": "https://himalayas.app",
-  "title": "Executive Virtual Assistant (Remote | LATAM Only)",
-  "company": "Purple",
-  "url": "https://himalayas.app/companies/gowithpurple/jobs/executive-virtual-assistant-remote-latam-only?utm_source=api",
-  "published": "2026-12-01T19:31:09Z",
-  "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), French Guiana, Grenada, Guadeloupe, Guatemala, Guyana, Haiti, Honduras, Jamaica, Martinique, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Barthélemy, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Vincent and the Grenadines, Sint Maarten (Dutch part), Suriname, Trinidad and Tobago, Turks and Caicos Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
-  "modality": "remote",
-  "scope": "international",
-  "job_type": "Full Time",
-  "full_time": true,
-  "score": 73,
-  "why": [
-   "virtual assistant",
-   "excel",
-   "google sheets",
-   "process improvement",
-   "workflow",
    "pide LATAM"
   ],
   "first_seen": "2026-12-14T16:14:01Z"
@@ -2560,5 +2490,60 @@
    "pide LATAM"
   ],
   "first_seen": "2026-12-31T02:38:51Z"
+ },
+ {
+  "id": "himalayas:https://himalayas.app/companies/freedup/jobs/remote-executive-assistant-business-personal-support",
+  "source": "himalayas",
+  "source_name": "Himalayas",
+  "source_home": "https://himalayas.app",
+  "title": "Remote Executive Assistant - Business & Personal Support",
+  "company": "FreedUp",
+  "url": "https://himalayas.app/companies/freedup/jobs/remote-executive-assistant-business-personal-support?utm_source=api",
+  "published": "2026-12-31T19:34:53Z",
+  "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
+  "modality": "remote",
+  "scope": "international",
+  "job_type": "Full Time",
+  "full_time": true,
+  "score": 70,
+  "why": [
+   "executive assistant",
+   "excel",
+   "invoic",
+   "pide LATAM"
+  ],
+  "first_seen": "2026-12-14T16:14:01Z"
+ },
+ {
+  "id": "himalayas:https://himalayas.app/companies/cobalto-talent/jobs/05_full-charge-bookkeeper-ai-assisted",
+  "source": "himalayas",
+  "source_name": "Himalayas",
+  "source_home": "https://himalayas.app",
+  "title": "05_Full-Charge Bookkeeper (AI-Assisted)",
+  "company": "Cobalto Talent",
+  "url": "https://himalayas.app/companies/cobalto-talent/jobs/05_full-charge-bookkeeper-ai-assisted?utm_source=api",
+  "published": "2026-12-31T19:34:25Z",
+  "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), French Guiana, Greenland, Grenada, Guadeloupe, Guatemala, Guyana, Haiti, Honduras, Jamaica, Martinique, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Barthélemy, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, Sint Maarten (Dutch part), Suriname, Trinidad and Tobago, Turks and Caicos Islands, United States, United States Minor Outlying Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
+  "modality": "remote",
+  "scope": "international",
+  "job_type": "Full Time",
+  "full_time": true,
+  "score": 80,
+  "why": [
+   "bookkeep",
+   "excel",
+   "google sheets",
+   "reconcil",
+   "concilia",
+   "invoic",
+   "automat",
+   "process improvement",
+   "workflow",
+   "collections",
+   "quickbooks",
+   "xero",
+   "pide LATAM"
+  ],
+  "first_seen": "2026-12-14T16:14:01Z"
  }
 ]
