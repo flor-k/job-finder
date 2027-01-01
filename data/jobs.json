@@ -1117,31 +1117,6 @@
   "first_seen": "2026-12-14T16:14:01Z"
  },
  {
-  "id": "himalayas:https://himalayas.app/companies/adaptive-teams/jobs/amazon-operations-manager-fully-remote-8770080418",
-  "source": "himalayas",
-  "source_name": "Himalayas",
-  "source_home": "https://himalayas.app",
-  "title": "Amazon Operations Manager (Fully Remote)",
-  "company": "Adaptive Teams",
-  "url": "https://himalayas.app/companies/adaptive-teams/jobs/amazon-operations-manager-fully-remote-8770080418?utm_source=api",
-  "published": "2026-12-02T05:47:52Z",
-  "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), French Guiana, Greenland, Grenada, Guadeloupe, Guatemala, Guyana, Haiti, Honduras, Jamaica, Martinique, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Barthélemy, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, Sint Maarten (Dutch part), Suriname, Trinidad and Tobago, Turks and Caicos Islands, United States, United States Minor Outlying Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
-  "modality": "remote",
-  "scope": "international",
-  "job_type": "Full Time",
-  "full_time": true,
-  "score": 74,
-  "why": [
-   "operations",
-   "excel",
-   "google sheets",
-   "automat",
-   "workflow",
-   "pide LATAM"
-  ],
-  "first_seen": "2026-12-14T16:14:01Z"
- },
- {
   "id": "himalayas:https://himalayas.app/companies/motum/jobs/payroll-billing-coordinator",
   "source": "himalayas",
   "source_name": "Himalayas",
@@ -2545,5 +2520,110 @@
    "pide LATAM"
   ],
   "first_seen": "2026-12-14T16:14:01Z"
+ },
+ {
+  "id": "himalayas:https://himalayas.app/companies/gowithpurple/jobs/operations-manager-remote-latam-only",
+  "source": "himalayas",
+  "source_name": "Himalayas",
+  "source_home": "https://himalayas.app",
+  "title": "Operations Manager (Remote | LATAM Only)",
+  "company": "Purple",
+  "url": "https://himalayas.app/companies/gowithpurple/jobs/operations-manager-remote-latam-only?utm_source=api",
+  "published": "2027-01-01T04:16:36Z",
+  "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
+  "modality": "remote",
+  "scope": "international",
+  "job_type": "Full Time",
+  "full_time": true,
+  "score": 69,
+  "why": [
+   "operations",
+   "excel",
+   "process improvement",
+   "workflow",
+   "pide LATAM"
+  ],
+  "first_seen": "2027-01-01T08:13:06Z"
+ },
+ {
+  "id": "himalayas:https://himalayas.app/companies/the-global-talent-co/jobs/ecommerce-operations-analyst",
+  "source": "himalayas",
+  "source_name": "Himalayas",
+  "source_home": "https://himalayas.app",
+  "title": "Ecommerce Operations Analyst",
+  "company": "The Global Talent Co.",
+  "url": "https://himalayas.app/companies/the-global-talent-co/jobs/ecommerce-operations-analyst?utm_source=api",
+  "published": "2027-01-01T03:09:37Z",
+  "location": "Argentina, Brazil, Chile, Colombia, Mexico, Peru",
+  "modality": "remote",
+  "scope": "international",
+  "job_type": "Full Time",
+  "full_time": true,
+  "score": 90,
+  "why": [
+   "operations",
+   "excel",
+   "google sheets",
+   "sql",
+   "automat",
+   "n8n",
+   "workflow",
+   "spreadsheet",
+   "collections",
+   "pide LATAM"
+  ],
+  "first_seen": "2027-01-01T08:13:06Z"
+ },
+ {
+  "id": "himalayas:https://himalayas.app/companies/hyre/jobs/general-virtual-assistant",
+  "source": "himalayas",
+  "source_name": "Himalayas",
+  "source_home": "https://himalayas.app",
+  "title": "General Virtual Assistant",
+  "company": "Hyre",
+  "url": "https://himalayas.app/companies/hyre/jobs/general-virtual-assistant?utm_source=api",
+  "published": "2026-12-26T19:31:10Z",
+  "location": "Argentina, Brazil, Cameroon, Colombia, Guatemala, India, Kenya, Mexico, Pakistan, Peru, Philippines, South Africa, Venezuela",
+  "modality": "remote",
+  "scope": "international",
+  "job_type": "Full Time",
+  "full_time": true,
+  "score": 59,
+  "why": [
+   "virtual assistant",
+   "invoic",
+   "pide LATAM"
+  ],
+  "first_seen": "2026-12-19T16:59:40Z"
+ },
+ {
+  "id": "himalayas:https://himalayas.app/companies/job-duck/jobs/v107-legal-accounts-receivable-assistant",
+  "source": "himalayas",
+  "source_name": "Himalayas",
+  "source_home": "https://himalayas.app",
+  "title": "V107 - Legal Accounts Receivable Assistant",
+  "company": "Job Duck",
+  "url": "https://himalayas.app/companies/job-duck/jobs/v107-legal-accounts-receivable-assistant?utm_source=api",
+  "published": "2027-01-01T01:54:29Z",
+  "location": "Argentina, Chile, Colombia, El Salvador, Honduras, Mexico, Peru, United States",
+  "modality": "remote",
+  "scope": "international",
+  "job_type": "Full Time",
+  "full_time": true,
+  "score": 90,
+  "why": [
+   "assistant",
+   "accounts receivable",
+   "excel",
+   "erp",
+   "reconcil",
+   "concilia",
+   "invoic",
+   "process improvement",
+   "workflow",
+   "collections",
+   "pide LATAM"
+  ],
+  "first_seen": "2027-01-01T08:13:06Z"
  }
 ]
