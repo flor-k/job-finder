@@ -319,31 +319,6 @@
   "first_seen": "2026-12-14T16:14:01Z"
  },
  {
-  "id": "himalayas:https://himalayas.app/companies/there-is-talent/jobs/admin-virtual-assistant-full-time-remote-latam",
-  "source": "himalayas",
-  "source_name": "Himalayas",
-  "source_home": "https://himalayas.app",
-  "title": "Admin Virtual Assistant Full-Time – Remote LATAM",
-  "company": "There is Talent",
-  "url": "https://himalayas.app/companies/there-is-talent/jobs/admin-virtual-assistant-full-time-remote-latam?utm_source=api",
-  "published": "2026-12-03T01:03:34Z",
-  "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), French Guiana, Grenada, Guadeloupe, Guatemala, Guyana, Haiti, Honduras, Jamaica, Martinique, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Barthélemy, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Vincent and the Grenadines, Sint Maarten (Dutch part), Suriname, Trinidad and Tobago, Turks and Caicos Islands, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
-  "modality": "remote",
-  "scope": "international",
-  "job_type": "Full Time",
-  "full_time": true,
-  "score": 68,
-  "why": [
-   "admin",
-   "virtual assistant",
-   "excel",
-   "google sheets",
-   "spreadsheet",
-   "pide LATAM"
-  ],
-  "first_seen": "2026-12-14T16:14:01Z"
- },
- {
   "id": "himalayas:https://himalayas.app/companies/freedup/jobs/remote-executive-assistant-marketing-and-communications-support-latam",
   "source": "himalayas",
   "source_name": "Himalayas",
@@ -2627,5 +2602,26 @@
    "pide LATAM"
   ],
   "first_seen": "2026-12-14T16:14:01Z"
+ },
+ {
+  "id": "wwr:https://weworkremotely.com/remote-jobs/dr-dobias-healing-solutions-inc-e-commerce-operations-specialist-shopify-ai",
+  "source": "weworkremotely",
+  "source_name": "We Work Remotely",
+  "source_home": "https://weworkremotely.com",
+  "title": "E-commerce & Operations Specialist (Shopify & AI)",
+  "company": "Dr. Dobias Healing Solutions Inc.",
+  "url": "https://weworkremotely.com/remote-jobs/dr-dobias-healing-solutions-inc-e-commerce-operations-specialist-shopify-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+  "published": "2027-01-02T00:39:59Z",
+  "location": "Anywhere in the World, British Columbia",
+  "modality": "remote",
+  "scope": "international",
+  "job_type": "Full-Time",
+  "full_time": true,
+  "score": 48,
+  "why": [
+   "operations",
+   "workflow"
+  ],
+  "first_seen": "2027-01-02T03:26:51Z"
  }
 ]
