@@ -73,28 +73,6 @@
   "first_seen": "2026-12-14T15:53:50Z"
  },
  {
-  "id": "wwr:https://weworkremotely.com/remote-jobs/justworks-hr-operations-manager-austria-trade-law-representative",
-  "source": "weworkremotely",
-  "source_name": "We Work Remotely",
-  "source_home": "https://weworkremotely.com",
-  "title": "HR Operations Manager & Austria Trade Law Representative",
-  "company": "Justworks",
-  "url": "https://weworkremotely.com/remote-jobs/justworks-hr-operations-manager-austria-trade-law-representative?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-  "published": "2026-12-03T06:04:16Z",
-  "location": "Anywhere in the World",
-  "modality": "remote",
-  "scope": "international",
-  "job_type": "Full-Time",
-  "full_time": true,
-  "score": 53,
-  "why": [
-   "operations",
-   "erp",
-   "workflow"
-  ],
-  "first_seen": "2026-12-14T16:14:01Z"
- },
- {
   "id": "wwr:https://weworkremotely.com/remote-jobs/ynab-relentlessly-curious-legal-operations-contracts-manager",
   "source": "weworkremotely",
   "source_name": "We Work Remotely",
@@ -228,27 +206,6 @@
   "why": [
    "operations",
    "automat"
-  ],
-  "first_seen": "2026-12-14T16:14:01Z"
- },
- {
-  "id": "wwr:https://weworkremotely.com/remote-jobs/coinbase-analyst-ii-treasury-operations",
-  "source": "weworkremotely",
-  "source_name": "We Work Remotely",
-  "source_home": "https://weworkremotely.com",
-  "title": "Analyst II, Treasury Operations",
-  "company": "Coinbase",
-  "url": "https://weworkremotely.com/remote-jobs/coinbase-analyst-ii-treasury-operations?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-  "published": "2026-12-03T06:01:41Z",
-  "location": "Anywhere in the World",
-  "modality": "remote",
-  "scope": "international",
-  "job_type": "Full-Time",
-  "full_time": true,
-  "score": 48,
-  "why": [
-   "operations",
-   "workflow"
   ],
   "first_seen": "2026-12-14T16:14:01Z"
  },
